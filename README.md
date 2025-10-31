@@ -12,3 +12,4 @@ Defaults:
 - Java 17
 - Group ID: com.bigcompany
 - Artifact ID: org-analyzer
+# org-analyzer
